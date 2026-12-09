@@ -5,6 +5,8 @@ Steam판 **Ys SEVEN** 비공식 한글패치입니다. 게임 파일은 포함�
 **[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-seven-korean-patch/releases/download/v1.0/Ys-SEVEN-Korean-Patch-v1.0.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-seven-korean-patch/releases/tag/v1.0)
 
 ![타이틀 화면(메뉴 그림은 원문 영어)](images/seven_title.jpg)
+![대사 화면](images/seven_dialog.jpg)
+![메뉴 화면(메뉴 그림은 원문 영어)](images/seven_menu.jpg)
 
 ## 설치와 제거
 
