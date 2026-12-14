@@ -2,7 +2,9 @@
 
 Steam판 **Ys SEVEN** 비공식 한글패치입니다. 게임 파일은 포함하지 않으며, 설치할 때 내 PC의 게임 파일에 번역을 덧입힙니다.
 
-**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-seven-korean-patch/releases/download/v1.0/Ys-SEVEN-Korean-Patch-v1.0.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-seven-korean-patch/releases/tag/v1.0)
+**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-seven-korean-patch/releases/download/v1.10/Ys-SEVEN-Korean-Patch-v1.10.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-seven-korean-patch/releases/tag/v1.10)
+
+새 판(v1.10)은 게임 폴더를 확인하고 고를 수 있는 설치 창이 추가되었습니다. 번역과 패치 데이터는 v1.0과 같으며, 버전 표기를 v0.00 형식으로 바꿨습니다. v1.0을 이미 설치했다면 다시 설치하지 않아도 됩니다.
 
 ![타이틀 화면(메뉴 그림은 원문 영어)](images/seven_title.jpg)
 ![대사 화면](images/seven_dialog.jpg)
@@ -11,8 +13,8 @@ Steam판 **Ys SEVEN** 비공식 한글패치입니다. 게임 파일은 포함�
 ## 설치와 제거
 
 1. 게임과 런처를 종료하고 ZIP을 새 폴더에 모두 풉니다.
-2. `Ys SEVEN 한글패치 설치.bat`을 실행합니다. 게임 폴더는 자동으로 찾고, 못 찾으면 폴더 선택 창이 뜹니다.
-3. 원본 파일은 게임 폴더의 `KoreanPatch_Backup`에 백업됩니다. 제거는 제거 .bat 또는 Steam의 「게임 파일 무결성 확인」을 사용하세요.
+2. `Ys SEVEN 한글패치 설치.bat`을 실행하면 「한글패치 설치」 창이 열리고, Steam 라이브러리에서 게임 폴더를 자동으로 찾아 「게임 설치 폴더」 칸에 채웁니다. 찾지 못했거나 다른 곳에 설치했다면 [찾아보기...]로 폴더를 고르거나, 경로를 칸에 붙여 넣거나, 게임 폴더를 창 또는 설치 .bat 위에 끌어다 놓으세요. 폴더를 확인하고 [설치]를 누르면 설치되며, 진행 기록과 결과가 같은 창에 나옵니다. 설치 창은 레지스트리를 읽거나 쓰지 않습니다.
+3. 원본 파일은 게임 폴더의 `KoreanPatch_Backup`에 백업됩니다. 제거는 제거 .bat을 실행해도 같은 창이 열리니 [제거] 버튼을 누르거나, Steam의 「게임 파일 무결성 확인」을 사용하세요.
 4. 런처에서 게임 언어는 일본어로 둡니다.
 
 ## 참고
