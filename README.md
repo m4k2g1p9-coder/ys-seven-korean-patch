@@ -2,9 +2,16 @@
 
 Steam판 **Ys SEVEN** 비공식 한글패치입니다. 게임 파일은 포함하지 않으며, 설치할 때 내 PC의 게임 파일에 번역을 덧입힙니다.
 
-**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-seven-korean-patch/releases/download/v1.10/Ys-SEVEN-Korean-Patch-v1.10.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-seven-korean-patch/releases/tag/v1.10)
+**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-seven-korean-patch/releases/download/v1.20/Ys-SEVEN-Korean-Patch-v1.20.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-seven-korean-patch/releases/tag/v1.20)
 
-새 판(v1.10)은 게임 폴더를 확인하고 고를 수 있는 설치 창이 추가되었습니다. 번역과 패치 데이터는 v1.0과 같으며, 버전 표기를 v0.00 형식으로 바꿨습니다. v1.0을 이미 설치했다면 다시 설치하지 않아도 됩니다.
+v1.20에서 바뀐 점:
+
+- 번역 전수검사에서 찾은 오역·말투·이름 표기 1,248줄을 고쳤습니다.
+- 남아 있던 그림 46장(지명 33장, 도움말 12장, 세계 지도)을 한글로 바꿨습니다.
+- 지명·보스 이름 그림 5개(샤누아의 거목, 불의 영장, 화식조, 모래 먹는 자, 티아르나)를 본문 표기에 맞췄습니다.
+- 설치 프로그램이 원본 백업이 없는 이전 판도 새 판으로 갱신합니다.
+
+이전 판을 지우지 않고 그 위에 바로 설치하면 됩니다. 제거하면 한글패치를 설치하기 전의 원본으로 돌아갑니다. 새로 바꾼 그림과 문구를 게임의 모든 화면에서 확인하지는 못했습니다. 이상한 글자나 자국이 보이면 화면과 함께 알려 주세요.
 
 ![타이틀 화면(메뉴 그림은 원문 영어)](images/seven_title.jpg)
 ![대사 화면](images/seven_dialog.jpg)
@@ -21,10 +28,11 @@ Steam판 **Ys SEVEN** 비공식 한글패치입니다. 게임 파일은 포함�
 
 - 폰트는 패치에 포함하지 않고, 설치할 때 `font.bin`을 치워 시스템 폰트를 쓰게 합니다.
 - 지원 빌드는 Steam buildid 2135016입니다. 다른 빌드에서는 설치가 막힙니다.
+- 채집·소재 얻기 결과 등 실행 파일 안의 짧은 문구 5개는 Steam 보호 때문에 일본어로 나옵니다.
 - 실제 게임에서 전체 플레이로 확인하지 못한 시험판입니다.
 
 ## 알림
 
 - 비공식 팬 번역이며 게임 제작사와 무관합니다. 게임은 별도로 구입해야 합니다.
 - 번역 오류와 화면 깨짐은 [Issues](https://github.com/m4k2g1p9-coder/ys-seven-korean-patch/issues)로 알려 주세요.
-- 글꼴 라이선스(Noto Sans/Serif KR, SIL OFL 1.1)는 ZIP의 `licenses` 폴더에 있습니다.
+- 글꼴 라이선스(Noto Sans/Serif KR, 나눔손글씨 펜, SIL OFL 1.1)는 ZIP의 `licenses` 폴더에 있습니다.
